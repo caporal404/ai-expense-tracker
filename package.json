@@ -6,7 +6,9 @@
   "type": "module",
   "scripts": {
     "start": "node backend/server.js",
-    "dev": "nodemon backend/server.js"
+    "dev": "nodemon backend/server.js",
+    "migrate": "node backend/scripts/migrate.js",
+    "migrate:reset": "node backend/scripts/migrate.js  --reset"
   },
   "author": "caporal404",
   "license": "ISC",
