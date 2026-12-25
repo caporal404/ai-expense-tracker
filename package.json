@@ -2,10 +2,23 @@
   "name": "ai-expense-tracker",
   "version": "1.0.0",
   "description": "PERN AI Expense Tracker",
-  "main": "server.js",
+  "main": "backend/server.js",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js"
   },
   "author": "caporal404",
-  "license": "ISC"
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^10.0.0",
+    "express": "^5.3.0",
+    "helmet": "^4.6.0",
+    "morgan": "^1.12.1",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
 }
